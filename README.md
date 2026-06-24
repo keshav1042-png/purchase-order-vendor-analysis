@@ -2,10 +2,9 @@
 Procurement analytics project using Python to analyze vendor performance, purchasing trends, delivery status, and procurement spending through data visualization and business insights.
 # Purchase Order and Vendor Analysis
 
-## Overview
-This project analyzes procurement transactions to evaluate vendor performance, spending patterns, and operational efficiency. Using Python and data analysis libraries, the project generates insights that help optimize purchasing decisions and supplier management.
+This project focuses on analyzing procurement transactions to evaluate vendor performance and purchasing trends. It provides insights into spending patterns and supports data-driven procurement decisions.
 
-## Technologies Used
+## Tools Used
 - Python
 - Pandas
 - NumPy
@@ -13,63 +12,24 @@ This project analyzes procurement transactions to evaluate vendor performance, s
 - Seaborn
 
 ## Features
-- Generated and analyzed purchase order data for procurement operations.
-- Performed vendor-wise spend analysis to identify key suppliers.
-- Conducted category-wise and region-wise expenditure analysis.
-- Evaluated supplier lead times and delivery performance.
-- Analyzed monthly procurement spending trends.
-- Created visualizations for better decision-making and reporting.
-- Generated business insights to support procurement and supply chain management.
-
-## Dataset
-The project uses a synthetic dataset containing:
-- Purchase Order ID
-- Order Date
-- Vendor Information
-- Product Category
-- Item Details
-- Quantity Purchased
-- Unit Price
-- Lead Time
-- Delivery Status
-- Region
-- Total Order Value
+- Vendor-wise spend analysis
+- Category-wise expenditure analysis
+- Region-wise spending analysis
+- Lead time analysis
+- Delivery status analysis
+- Monthly procurement trend analysis
+- Data visualization and business insights
 
 ## Key Insights
-- Identified the highest-spending vendors.
-- Determined top procurement categories.
-- Analyzed regional spending patterns.
-- Evaluated average supplier lead times.
-- Measured average order value and delivery performance.
-
-## Project Structure
-```
-purchase-order-vendor-analysis/
-│
-├── purchase_order_vendor_analysis.py
-├── purchase_orders_dataset.csv
-├── README.md
-└── requirements.txt
-```
-
-## Installation
-
-```bash
-pip install pandas numpy matplotlib seaborn
-```
-
-## Run
-
-```bash
-python purchase_order_vendor_analysis.py
-```
+- Identifies top vendors based on spending.
+- Highlights major procurement categories.
+- Analyzes regional spending patterns.
+- Evaluates supplier lead times and delivery performance.
+- Tracks monthly procurement expenditure trends.
 
 ## Applications
-This project is relevant for:
-- Procurement Analyst
-- Purchasing Intern
-- Supply Chain Analyst
-- Operations Analyst
+- Procurement Analytics
+- Vendor Performance Evaluation
+- Supply Chain Management
+- Purchasing and Operations Analysis
 
-## Author
-Keshav Aggarwal
